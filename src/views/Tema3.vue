@@ -25,7 +25,7 @@
       
     separador(data-aos="zoom-in-left")
     #t_3_1.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 3.1. Equipos para monitoreo y medición
+      h2 3.1 Equipos para monitoreo y medición
 
     .bloque-texto-g.bloque-texto-g--inverso.bg09.p-3.p-sm-4.p-md-5.mb-3(data-aos="zoom-in-left")
       .bloque-texto-g__img(
@@ -106,14 +106,13 @@
           .col-5.col-lg-5.col-md-3
             img(src='@/assets/curso/temas/t3/1.png' alt='')
         h4.text-center Precisión
-        p Capacidad para generar mediciones cercanas al valor real.
-
+        p Grado de coincidencia entre la medición obtenida y el valor verdadero
       .tarjeta.bg01.p-4
         .row.justify-content-center.mb-3
           .col-5.col-lg-5.col-md-3
             img(src='@/assets/curso/temas/t3/2.png' alt='')
         h4.text-center Exactitud
-        p Grado de coincidencia entre la medición obtenida y el valor verdadero.
+        p Capacidad para generar mediciones cercanas al valor real.
 
       .tarjeta.bg01.p-4
         .row.justify-content-center.mb-3
@@ -169,7 +168,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_3_2.titulo-segundo.mb-4(data-aos="zoom-in-left")
-      h2 3.2. Recursos, herramientas e insumos utilizados en el monitoreo
+      h2 3.2 Recursos, herramientas e insumos utilizados en el monitoreo
     
     p Los recursos para el monitoreo agrícola comprenden el conjunto de herramientas, materiales, equipos auxiliares, insumos y elementos de apoyo que facilitan la ejecución de las actividades de campo y garantizan la correcta recolección, organización y conservación de la información.
     p La adecuada preparación de estos recursos contribuye a optimizar el trabajo, mejorar la calidad de los registros y reducir errores durante el proceso de monitoreo.
@@ -236,7 +235,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_3_3.titulo-segundo.mb-4(data-aos="zoom-in-left")
-      h2 3.3. Sistemas de posicionamiento global (GPS/GNSS)
+      h2 3.3 Sistemas de posicionamiento global (GPS/GNSS)
 
 
     .row.justify-content-center.align-items-center.mb-2(data-aos="zoom-in-left")
@@ -260,7 +259,7 @@
 
             .row(titulo="Aplicaciones del GPS/GNSS en el monitoreo agrícola")
               .col-md-12.mb-4.mb-md-0
-                p En el monitoreo agrícola, los sistemas GPS/GNSS permiten delimitar lotes, ubicar puntos de monitoreo, elaborar mapas y georreferenciar focos de plagas, enfermedades y arvenses. También facilitan el seguimiento de recorridos de inspección y permiten regresar a los mismos puntos para realizar evaluaciones periódicas. Su integración con Sistemas de Información Geográfica (SIG), drones, sensores e imágenes satelitales favorece el análisis espacial y la agricultura de precisión. De esta manera, la información georreferenciada contribuye a planificar y aplicar estrategias de Manejo Integrado de Plagas (MIP) de manera más localizada y eficiente.
+                p En el monitoreo agrícola, los sistemas GPS/GNSS permiten delimitar lotes, ubicar puntos de monitoreo, elaborar mapas y georreferenciar focos de plagas, enfermedades y arvenses. También facilitan el seguimiento de recorridos de inspección y permiten regresar a los mismos puntos para realizar evaluaciones periódicas. Su integración con sistemas de información geográfica (SIG), drones, sensores e imágenes satelitales favorece el análisis espacial y la agricultura de precisión. De esta manera, la información georreferenciada contribuye a planificar y aplicar estrategias de Manejo Integrado de Plagas (MIP) de manera más localizada y eficiente.
 
             .row(titulo="Ventajas del GPS/GNSS")
               .col-md-12.mb-4.mb-md-0
@@ -270,7 +269,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_3_4.titulo-segundo.mb-4(data-aos="zoom-in-left")
-      h2 3.4. Equipos de geoposicionamiento satelital
+      h2 3.4 Equipos de geoposicionamiento satelital
 
     p Los equipos de geoposicionamiento satelital son los dispositivos físicos que utilizan las señales emitidas por los sistemas GPS/GNSS para determinar con precisión la ubicación geográfica de un punto sobre la superficie terrestre. Estos equipos constituyen la herramienta de campo empleada por técnicos y profesionales para capturar coordenadas, registrar recorridos y georreferenciar la información obtenida durante el monitoreo agrícola. A continuación, se presentan algunos dispositivos: 
 

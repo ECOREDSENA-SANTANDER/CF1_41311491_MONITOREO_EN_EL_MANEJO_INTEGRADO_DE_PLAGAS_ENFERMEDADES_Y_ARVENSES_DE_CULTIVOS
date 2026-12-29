@@ -23,7 +23,7 @@
         
       separador(data-aos="zoom-in-left")
       #t_2_1.titulo-segundo.mb-5(data-aos="zoom-in-left")
-        h2 2.1. Variables climáticas de interés agrícola
+        h2 2.1 Variables climáticas de interés agrícola
 
     .row.justify-content-center.align-items-center.mb-2(data-aos="zoom-in-left")
         .col-lg-5.mb-3.col-9
@@ -174,7 +174,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_2_2.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 2.2. Variables edáficas para el monitoreo del cultivo
+      h2 2.2 Variables edáficas para el monitoreo del cultivo
 
 
     .row.justify-content-center.align-items-center.mb-2(data-aos="zoom-in-left")
@@ -244,7 +244,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_2_3.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 2.3. Fenología, fisiología y factores limitantes de la producción
+      h2 2.3 Fenología, fisiología y factores limitantes de la producción
 
     .row.justify-content-center.align-items-center.mb-2(data-aos="zoom-in-left")
         .col-lg-3.mb-3.col-8.col-md-6
@@ -437,7 +437,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_2_4.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 2.4. Relación entre las variables productivas y la sanidad del cultivo
+      h2 2.4 Relación entre las variables productivas y la sanidad del cultivo
 
     .row.justify-content-center.align-items-center.mb-3
       .col-lg-12

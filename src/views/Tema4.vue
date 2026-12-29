@@ -20,7 +20,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_4_1.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 4.1. Metodologías de monitoreo en cultivos
+      h2 4.1 Metodologías de monitoreo en cultivos
 
     .row.justify-content-center.mb-0(data-aos="zoom-in-left")
       .col-lg-5.col-10.col-md-9.mb-3
@@ -213,7 +213,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_4_2.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 4.2. Programación de recursos tecnológicos 
+      h2 4.2 Programación de recursos tecnológicos 
 
     .row.justify-content-center.align-items-center.mb-3
       .col-lg-12
@@ -287,7 +287,7 @@
     
     separador(data-aos="zoom-in-left")
     #t_4_3.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 4.3. Selección de tecnologías según las variables a monitorear
+      h2 4.3 Selección de tecnologías según las variables a monitorear
 
     p La selección de tecnologías consiste en identificar y utilizar los equipos, dispositivos, aplicaciones y herramientas que mejor se adapten a las características de las variables productivas que serán evaluadas. No todas las variables requieren la misma tecnología; por ello, la elección debe realizarse considerando criterios técnicos que garanticen precisión, eficiencia y confiabilidad.
 
@@ -376,7 +376,7 @@
 
     separador(data-aos="zoom-in-left")
     #t_4_4.titulo-segundo.mb-5(data-aos="zoom-in-left")
-      h2 4.4. Criterios técnicos para la caracterización de las variables productivas
+      h2 4.4 Criterios técnicos para la caracterización de las variables productivas
 
     p La caracterización de las variables productivas consiste en identificar, describir, medir y registrar las condiciones del cultivo y del entorno mediante procedimientos técnicos estandarizados. Este proceso permite obtener información objetiva que sirva de base para evaluar el estado del sistema productivo y apoyar la toma de decisiones.
 

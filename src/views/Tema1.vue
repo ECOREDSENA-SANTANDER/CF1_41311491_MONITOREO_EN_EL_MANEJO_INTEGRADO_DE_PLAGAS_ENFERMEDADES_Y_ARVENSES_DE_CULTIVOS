@@ -16,13 +16,13 @@
               img(src='@/assets/curso/temas/t1/img02.png', alt='')
             .col-lg-10
               p La producción agrícola enfrenta de manera permanente diversos factores que pueden afectar el crecimiento, desarrollo y rendimiento de los cultivos. Entre estos se encuentran las plagas, las enfermedades y las arvenses, cuya presencia y comportamiento dependen de la interacción entre el cultivo, las condiciones ambientales y las prácticas de manejo implementadas por el productor. Para minimizar los impactos ocasionados por estos organismos y garantizar una producción sostenible, es necesario contar con herramientas que permitan conocer oportunamente el estado fitosanitario del cultivo y apoyar la toma de decisiones técnicas.
-          p En este contexto, el monitoreo agrícola constituye uno de los componentes fundamentales del Manejo Integrado de Plagas (MIP), ya que proporciona información sistemática sobre las variables productivas del cultivo, facilitando la identificación temprana de problemas fitosanitarios y la implementación de medidas de manejo basadas en evidencia. Mediante la observación, medición, registro y análisis de información relacionada con el cultivo, el suelo, el clima y los organismos asociados, el monitoreo permite evaluar la dinámica de las poblaciones de plagas, la incidencia y severidad de enfermedades, el desarrollo de las arvenses y las condiciones que favorecen su aparición. 
+          p En este contexto, el monitoreo agrícola constituye uno de los componentes fundamentales del manejo Integrado de plagas (MIP), ya que proporciona información sistemática sobre las variables productivas del cultivo, facilitando la identificación temprana de problemas fitosanitarios y la implementación de medidas de manejo basadas en evidencia. Mediante la observación, medición, registro y análisis de información relacionada con el cultivo, el suelo, el clima y los organismos asociados, el monitoreo permite evaluar la dinámica de las poblaciones de plagas, la incidencia y severidad de enfermedades, el desarrollo de las arvenses y las condiciones que favorecen su aparición. 
 
       p El conocimiento de estas variables constituye la base para establecer programas de vigilancia fitosanitaria, determinar los umbrales de daño económico y seleccionar estrategias de manejo acordes con las condiciones particulares de cada sistema productivo. De esta manera, el monitoreo contribuye a optimizar el uso de los recursos, reducir aplicaciones innecesarias de plaguicidas, disminuir los costos de producción y fortalecer la sostenibilidad ambiental de la actividad agrícola.
 
       separador(data-aos="zoom-in-left")
       #t_1_1.titulo-segundo.mb-5(data-aos="zoom-in-left")
-        h2 1.1. Conceptos y principios del monitoreo agrícola
+        h2 1.1 Conceptos y principios del monitoreo agrícola
 
       .row.justify-content-center.mb-2(data-aos="zoom-in-left")
         .col-lg-8.mb-3
@@ -423,7 +423,7 @@
 
       separador(data-aos="zoom-in-left")
       #t_1_2.titulo-segundo.mb-5(data-aos="zoom-in-left")
-        h2 1.2. Plagas, enfermedades y arvenses como variables de monitoreo
+        h2 1.2 Plagas, enfermedades y arvenses como variables de monitoreo
 
       .row.justify-content-center.align-items-center.mb-2(data-aos="zoom-in-left")
         .col-lg-1.mb-3.col-4.col-md-3
@@ -436,7 +436,7 @@
         .col-lg-12
           figure
             .video
-              iframe(width="560" height="315" src="https://www.youtube.com/embed/CLyiRigsnm0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+              iframe(width="560" height="315" src="https://www.youtube.com/embed/CLyiRigsnm0" title="Buenas prácticas de manejo de plagas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
           figcaption Video. Buenas prácticas de manejo de plagas
 
       .row.justify-content-start.mb-4(data-aos="zoom-in-left")
@@ -575,7 +575,7 @@
 
       separador(data-aos="zoom-in-left")
       #t_1_3.titulo-segundo.mb-5(data-aos="zoom-in-left")
-        h2 1.3. Umbrales de daño y criterios para la toma de decisiones
+        h2 1.3 Umbrales de daño y criterios para la toma de decisiones
 
       p El monitoreo adquiere valor cuando la información obtenida se utiliza para decidir el momento y el tipo de intervención más adecuado. Para ello se emplean los conceptos de nivel de daño, umbral económico y umbral de acción, que permiten fundamentar las decisiones dentro del Manejo Integrado de Plagas.
       .row.justify-content-center(data-aos="zoom-in-left")
